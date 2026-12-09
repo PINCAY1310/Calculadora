@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Calculadora Evolutiva
 
 Proyecto base: calculadora de consola desarrollada en la Practica 3
@@ -11,3 +12,6 @@ pruebas de software y mantenimiento evolutivo (ver `CHANGELOG.md`).
 ```bash
 python calculadora.py
 ```
+=======
+# Calculadora
+>>>>>>> d665c8f328fa222175ad632e3a65be8f4bde4724
