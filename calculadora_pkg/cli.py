@@ -37,7 +37,8 @@ def menu():
     print("3. Multiplicar")
     print("4. Dividir")
     print("5. Potencia")
-    print("6. Salir")
+    print("6. Factorial")
+    print("7. Salir")
 
 
 def main():
@@ -45,7 +46,7 @@ def main():
         menu()
         opcion = input("Elige una opcion: ")
 
-        if opcion == "6":
+        if opcion == "7":
             print("Hasta luego.")
             break
 
@@ -64,6 +65,9 @@ def main():
                 base = _pedir_numero("Ingresa la base: ")
                 exponente = _pedir_entero("Ingresa el exponente (entero >= 0): ")
                 print("Resultado:", ops.potencia(base, exponente))
+            elif opcion == "6":
+                n = _pedir_entero("Ingresa un numero entero >= 0: ")
+                print("Resultado:", ops.factorial(n))
             else:
                 print("Opcion invalida")
         except ErrorDeValidacion as e:
